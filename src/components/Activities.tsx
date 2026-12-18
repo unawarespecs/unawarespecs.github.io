@@ -67,6 +67,16 @@ export function Activities() {
                     <span>{cert.date}</span>
                     <span className="dot-sep">·</span>
                     {/* <span className="cert-id">{cert.credential}</span>
+                    <span className="dot-sep">·</span>
+                    {credentialUrl(cert.credential_issuer, cert.credential) && (
+                      <a
+                        href={credentialUrl(cert.credential_issuer, cert.credential)}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        Show credential
+                      </a>
+                    )}
                     <span className="dot-sep">·</span> */}
                     {credentialUrl(cert.credential_issuer, cert.credential) && (
                       <a
