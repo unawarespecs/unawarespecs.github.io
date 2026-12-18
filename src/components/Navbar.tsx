@@ -66,7 +66,7 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
           }}
         >
           {/* <span className="brand-mark">{profile.initials}</span> */}
-          <img src="img/profpic.png" className="brand-mark" alt="Profile picture"></img>
+          <img src="img/profpic_professional.webp" className="brand-mark" alt="Profile picture"></img>
           <span className="brand-text">
             {profile.name}
             <span className="brand-role">{profile.role}</span>

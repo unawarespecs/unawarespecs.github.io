@@ -11,7 +11,7 @@ import { useEffect } from 'react'
 
 function App() {
   const { theme, toggleTheme } = useTheme()
-  const title = "CDG Test"
+  const title = "Christian's Portfolio Website"
 
   // Set document title
   useEffect(() => {

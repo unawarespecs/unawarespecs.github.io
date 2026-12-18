@@ -3,6 +3,17 @@ import { Icon } from './icons'
 import { Section } from './Section'
 
 export function Activities() {
+  const credentialUrl = (issuer: string, credential: string) => {
+    switch (issuer) {
+      case 'coursera':
+        return `https://www.coursera.org/account/accomplishments/verify/${credential}`
+      case 'credly':
+        return `https://www.credly.com/badges/${credential}`
+      default:
+        return undefined
+    }
+  }
+
   return (
     <Section
       id="activities"
@@ -56,6 +67,16 @@ export function Activities() {
                     <span>{cert.date}</span>
                     <span className="dot-sep">·</span>
                     <span className="cert-id">{cert.credential}</span>
+                    <span className="dot-sep">·</span>
+                    {credentialUrl(cert.credential_issuer, cert.credential) && (
+                      <a
+                        href={credentialUrl(cert.credential_issuer, cert.credential)}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        Show credential
+                      </a>
+                    )}
                   </div>
                 </div>
               </li>

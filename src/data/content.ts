@@ -123,7 +123,10 @@ export const projects: Project[] = [
       "A full-stack app for renting premium cars. A Spring Boot REST API handles cars, customers, and rental history, with an Angular frontend on top. Built for Application Development 2 (ITS181-02).",
     stack: ["Angular", "TypeScript", "Spring Boot", "Java", "MySQL"],
     links: [
-      { label: "Live demo (frontend only)", href: "https://sixth-crowd-05418823.figma.site" },
+      {
+        label: "Live demo (frontend only)",
+        href: "https://sixth-crowd-05418823.figma.site",
+      },
       { label: "Source", href: "https://github.com/unawarespecs/veloce" },
     ],
     year: "2026",
@@ -187,6 +190,13 @@ export const projects: Project[] = [
 
 export const seminars: Seminar[] = [
   {
+    name: "CyberSync: AI Cybersecurity Talk & Bug Bounty Workshop",
+    event: "Cybersecurity talk & practical events",
+    date: "November 2026",
+    location: "Online",
+    note: "Learned about the role of AI in bug hunting and reporting, followed with a hands-on workshop where I did vulnerability testing and bug reporting with AI tools.",
+  },
+  {
     name: "Google Sync: Timeless 26'-27'",
     event: "GDGoC Mapúa Makati General Assembly - organization meetup",
     date: "September 2026",
@@ -211,69 +221,94 @@ export const seminars: Seminar[] = [
 
 export const certifications: Certification[] = [
   {
+    name: "Design Patterns",
+    issuer: "University of Alberta (Coursera)",
+    date: "December 2026",
+    credential: "9SG3P8NA2F1R",
+    credential_issuer: "coursera",
+  },
+  {
+    name: "Ethical Hacker",
+    issuer: "Cisco (Credly)",
+    date: "October 2026",
+    credential: "9ba4ce85-bc65-47a1-91ff-baeba0b964bc",
+    credential_issuer: "credly",
+  },
+  {
     name: "Enterprise Systems",
     issuer: "University of Minnesota (Coursera)",
     date: "October 2026",
     credential: "6AKY3PXL9YZH",
+    credential_issuer: "coursera",
   },
   {
     name: "Angular for Front End Engineers",
     issuer: "Codio (Coursera)",
     date: "August 2026",
     credential: "SJOI9DB17X9G",
+    credential_issuer: "coursera",
   },
   {
     name: "Operating Systems Fundamentals",
     issuer: "Akamai (Coursera)",
     date: "July 2026",
     credential: "5AOV5FQG0WCF",
+    credential_issuer: "coursera",
   },
   {
     name: "Principles of Secure Coding",
     issuer: "University of California, Davis (Coursera)",
     date: "July 2026",
     credential: "SWMNUJTDQAQZ",
+    credential_issuer: "coursera",
   },
   {
     name: "Version Control with Git",
     issuer: "Atlassian (Coursera)",
     date: "April 2026",
     credential: "S86JNQ5RJW7U",
+    credential_issuer: "coursera",
   },
   {
     name: "Essential Tools for Application Development",
     issuer: "LearnQuest (Coursera)",
     date: "April 2026",
     credential: "63V8LB74LTTH",
+    credential_issuer: "coursera",
   },
   {
     name: "Essentials of Entrepreneurship: Thinking & Action",
     issuer: "University of California, Irvine (Coursera)",
     date: "December 2025",
     credential: "K058NK4DK0BZ",
+    credential_issuer: "coursera",
   },
   {
     name: "Agile Project Management",
     issuer: "Packt (Coursera)",
     date: "February 2025",
     credential: "J81T7H6ITRJ1",
+    credential_issuer: "coursera",
   },
   {
     name: "Introduction to DevOps",
     issuer: "IBM (Coursera)",
     date: "February 2025",
     credential: "SJOI9DB17X9G",
+    credential_issuer: "coursera",
   },
   {
     name: "Foundations of Cybersecurity",
     issuer: "Google (Coursera)",
     date: "February 2025",
     credential: "NPAQJ7NW8ATD",
+    credential_issuer: "coursera",
   },
   {
     name: "The Critical Role of IT Support Staff in Healthcare",
     issuer: "Johns Hopkins University (Coursera)",
     date: "September 2024",
     credential: "LD9DJTPWIH5U",
+    credential_issuer: "coursera",
   },
 ];
